@@ -1,6 +1,6 @@
 # Lockstep Sim documentation
 
-The documentation for **Lockstep Sim**, an Unreal Engine plugin by Grayback Games, sold on Fab. The same pages ship inside the plugin's `Docs` folder.
+The documentation for **Lockstep Sim**, an Unreal Engine plugin by Good Pixel Games, sold on Fab. The same pages ship inside the plugin's `Docs` folder.
 
 Deterministic lockstep simulation for Unreal Engine: thousands of units in multiplayer, with only the
 players' orders on the network. Fixed-point math, a fixed tick, checksums and a desync finder that names
@@ -49,4 +49,4 @@ So you know before you build on it:
 
 ## Support
 
-Questions, bug reports and feedback: [graybackgames@gmail.com](mailto:graybackgames@gmail.com).
+Questions, bug reports and feedback: [goodpixelgames@gmail.com](mailto:goodpixelgames@gmail.com).
