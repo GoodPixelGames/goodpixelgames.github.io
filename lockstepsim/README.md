@@ -41,8 +41,8 @@ So you know before you build on it:
   (IPv4, like `192.168.1.20`, or `localhost`). Names are not looked up. To play over the internet the
   host needs a port forward for the TCP port.
 - **No encryption and no password.** Connections are plain TCP. Anyone who can reach the host's port
-  with the same build and rules can join, up to the player limit. A host listens on its own PC only
-  until **Allow other computers** is switched on.
+  with a matching network version, tick rate and rules can join, up to the player limit. A host listens
+  on its own PC only until **Allow other computers** is switched on.
 - **No cheat protection.** In lockstep every player's computer holds the whole game, so a modified
   game could read information your game hides, such as units under fog of war. This suits co-op and
   games among friends. A competitive game needs its own measures.
